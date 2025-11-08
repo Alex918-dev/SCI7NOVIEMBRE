@@ -1,0 +1,12 @@
+C:\Users\UCLABRED02\Downloads\ConsoleApp1\SEGURIDAD\bin\Debug\SEGURIDAD.dll
+C:\Users\UCLABRED02\Downloads\ConsoleApp1\SEGURIDAD\bin\Debug\SEGURIDAD.pdb
+C:\Users\UCLABRED02\Downloads\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.csproj.AssemblyReference.cache
+C:\Users\UCLABRED02\Downloads\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.csproj.CoreCompileInputs.cache
+C:\Users\UCLABRED02\Downloads\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.dll
+C:\Users\UCLABRED02\Downloads\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.pdb
+C:\Users\HP Usuario\OneDrive\Documents\REPOSITORIOS\ConsoleApp1\SEGURIDAD\bin\Debug\SEGURIDAD.dll
+C:\Users\HP Usuario\OneDrive\Documents\REPOSITORIOS\ConsoleApp1\SEGURIDAD\bin\Debug\SEGURIDAD.pdb
+C:\Users\HP Usuario\OneDrive\Documents\REPOSITORIOS\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.csproj.AssemblyReference.cache
+C:\Users\HP Usuario\OneDrive\Documents\REPOSITORIOS\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.csproj.CoreCompileInputs.cache
+C:\Users\HP Usuario\OneDrive\Documents\REPOSITORIOS\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.dll
+C:\Users\HP Usuario\OneDrive\Documents\REPOSITORIOS\ConsoleApp1\SEGURIDAD\obj\Debug\SEGURIDAD.pdb
